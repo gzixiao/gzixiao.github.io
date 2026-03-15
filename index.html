@@ -1,0 +1,239 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+	<title>Zixiao Guo - Portfolio</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+
+	<style>
+		#header {
+			background: rgba(245, 245, 245, 0.8) !important;
+			backdrop-filter: blur(10px);
+			border-right: 1px solid rgba(0, 0, 0, 0.05);
+		}
+
+		#header nav ul {
+			border: none !important;
+		}
+
+		#header nav ul li {
+			border-top: none !important;
+		}
+
+		#header h1,
+		#header h1 a,
+		#header p {
+			color: #444 !important;
+		}
+
+		#header nav ul li a,
+		#header .icons a {
+			color: #666 !important;
+		}
+
+		#header nav ul li a:hover {
+			color: #000 !important;
+			background: rgba(0, 0, 0, 0.03) !important;
+		}
+
+		#header nav ul li a.active {
+			color: #000 !important;
+			font-weight: bold;
+			background: none !important;
+		}
+
+		#titleBar .toggle:before {
+			background: #222222;
+		}
+	</style>
+</head>
+
+<body class="is-preload">
+
+	<section id="header">
+		<header>
+			<span class="image avatar"><img src="images/touxiang.jpg" alt="Zixiao Guo" /></span>
+			<h1 id="logo"><a href="#">Zixiao Guo</a></h1>
+			<p>Master's Student @ Chinese Academy
+				of Sciences (CAS)<br />
+				Cryosphere Remote Sensing & AI<br />
+				Email: guozixiao@apm.ac.cn</p>
+		</header>
+		<nav id="nav">
+			<ul>
+				<li><a href="#about" class="active">About Me</a></li>
+				<li><a href="#skills">Skills</a></li>
+				<li><a href="#publications">Publications</a></li>
+				<li><a href="#projects">Research Projects</a></li>
+				<li><a href="#contact">Others</a></li>
+			</ul>
+		</nav>
+		<footer>
+			<ul class="icons">
+				<li><a href="https://github.com/gzixiao" target="_blank" class="icon brands fa-github"><span
+							class="label">Github</span></a></li>
+				<li><a href="mailto:guozixiao@apm.ac.cn" class="icon solid fa-envelope"><span
+							class="label">Email</span></a></li>
+			</ul>
+		</footer>
+	</section>
+
+	<div id="wrapper">
+		<div id="main">
+
+			<section id="about">
+				<div class="image main" data-position="center">
+					<img src="images/banner_new.jpg" alt="Cryosphere Remote Sensing" />
+				</div>
+				<div class="container">
+					<header class="major">
+						<h3>About Me</h3>
+						<p>Exploring the cryosphere through Artificial Intelligence.</p>
+					</header>
+					<p>I am a first-year Master's student majoring in Surveying and Mapping Science and Technology at
+						the Innovation Academy for Precision Measurement Science and Technology, Chinese Academy of
+						Sciences (CAS). My research primarily focuses on cryosphere remote sensing, specifically
+						exploring how advanced AI models can be integrated to solve complex geographical problems.</p>
+					<!-- <p>I am highly motivated and currently preparing to apply for an overseas Ph.D. program (CSC or full
+						scholarship) to further my research in ice dynamics and automated remote sensing interpretation.
+					</p> -->
+
+					<h4 style="margin-top: 2.5em; margin-bottom: 1em;">Education</h4>
+					<div id="edu-list"></div>
+
+					<h4 style="margin-top: 2.5em; margin-bottom: 1em;">Honors & Awards</h4>
+					<ul id="award-list" style="list-style: none; padding-left: 0; margin-bottom: 2em;"></ul>
+				</div>
+			</section>
+
+			<section id="skills">
+				<div class="container">
+					<h3>Technical Skills</h3>
+					<h4 style="margin-top: 1em; margin-bottom: 0.5em;">Deep Learning & Programming</h4>
+					<ul class="feature-icons" style="margin-bottom: 1.5em;">
+						<li class="icon brands fa-python">Python & Deep Learning</li>
+						<li class="icon solid fa-code">MATLAB</li>
+						<p>I am interested in programming. During my undergraduate studies, I actively applied
+							programming to solve practical course problems, including GNSS data processing, point cloud
+							data processing, and image processing. Having worked with languages such as Python, C, C#,
+							and JavaScript, I consider these programming languages to be powerful and essential tools
+							for tackling complex challenges.
+						</p>
+						<p>Currently, my primary programming language is Python, which I extensively use for image
+							processing and deep learning. My focus is particularly on semantic segmentation—utilizing
+							architectures like U-Net and DeepLab—as well as vision foundation models such as the Segment
+							Anything Model (SAM). In fact, my research heavily relies on applying SAM to extract specific features in Amery Ice Shelf and Petermann Glacier. Additionally, I maintain a strong interest in MATLAB, especially
+							regarding its application in the numerical simulation of glaciers.</p>
+					</ul>
+					<h4 style="margin-bottom: 0.5em;">Spatial Data Processing & Analysis</h4>
+					<ul class="feature-icons">
+						<li class="icon solid fa-globe">GIS Software</li>
+						<li class="icon solid fa-chart-area">Spatial Data Analysis</li>
+						<p>I am proficient in various Geographic Information System (GIS) software, such as ArcGIS Pro
+							and QGIS, and possess a solid understanding of the fundamental principles of spatial data
+							processing, particularly in handling multi-source remote sensing data. During my
+							undergraduate studies, I engaged extensively in processing diverse satellite datasets,
+							including the Sentinel and Landsat series, ICESat-2, and various derivative products.
+						</p>
+						<p>Currently, my primary focus is on exploring how to better leverage the Google Earth Engine
+							(GEE) platform to process these massive datasets, with a specific emphasis on its
+							applications in cryosphere remote sensing.</p>
+					</ul>
+				</div>
+			</section>
+
+			<section id="publications">
+				<div class="container">
+					<h3>Publications</h3>
+					<div id="pub-list"></div>
+				</div>
+			</section>
+
+			<section id="projects">
+				<div class="container">
+					<h3>Research Projects</h3>
+					<p>Focusing on ice shelf dynamics and automated feature extraction.</p>
+					<div style="margin-bottom: 2em;">
+						<h4 style="margin-bottom: 0.5em;">Cryosphere Feature Segmentation via SAM</h4>
+						<p>Fine-tuned the Segment Anything Model (SAM) using parameter-efficient methods like LoRA to
+							automatically and precisely segment supraglacial lakes and ice crevasses from remote sensing
+							imagery.</p>
+					</div>
+					<div style="margin-bottom: 2em;">
+						<h4 style="margin-bottom: 0.5em;">Amery Ice Shelf Dynamics Analysis</h4>
+						<p>Processed multi-source remote sensing data to analyze the ice flow velocity and evaluate the
+							rift propagation patterns on the Amery Ice Shelf.</p>
+					</div>
+				</div>
+			</section>
+
+			<section id="contact">
+				<div class="container">
+					<h3>Others</h3>
+					<p>I am actively seeking Ph.D. opportunities. Please feel free to reach out if you have any
+						questions or would like to discuss potential research collaborations.</p>
+					<ul class="actions">
+						<li><a href="" class="button">Download CV (PDF)</a></li>
+					</ul>
+				</div>
+			</section>
+
+		</div>
+	</div>
+
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+	<script src="data.js"></script>
+
+	<script>
+		$(document).ready(function () {
+			// 渲染教育经历
+			myData.education.forEach(edu => {
+				$('#edu-list').append(`
+                    <div style="margin-bottom: 1.5em;">
+                        <p style="margin-bottom: 0.2em; display: flex; justify-content: space-between;">
+                            <strong>${edu.degree}</strong>
+                            <span style="color: #888; font-size: 0.9em;">${edu.time}</span>
+                        </p>
+                        <p style="margin-bottom: 0; font-size: 0.95em;"><em>${edu.school}</em></p>
+                    </div>
+                `);
+			});
+
+			// 渲染奖项
+			myData.awards.forEach(award => {
+				$('#award-list').append(`
+                    <li style="margin-bottom: 0.8em; display: flex; justify-content: space-between; border-bottom: 1px dashed rgba(0,0,0,0.1); padding-bottom: 0.5em;">
+                        <span><strong>${award.name}</strong>, <em>${award.org}</em></span>
+                        <span style="color: #888; font-size: 0.9em; min-width: 60px; text-align: right;">[${award.year}]</span>
+                    </li>
+                `);
+			});
+
+			// 渲染论文
+			myData.publications.forEach(pub => {
+				let doiHtml = pub.doi ? `<p style="margin-bottom: 0.5em;"><a href="${pub.doi}" target="_blank">DOI: ${pub.doi.split('doi.org/')[1] || pub.doi}</a></p>` : '';
+				let descHtml = pub.desc ? `<p>${pub.desc}</p>` : '';
+
+				$('#pub-list').append(`
+                    <div style="margin-bottom: 2em;">
+                        <p style="margin-bottom: 0.5em;">[${pub.id}] ${pub.title} ${pub.journal ? pub.journal : ''}</p>
+                        ${doiHtml}
+                        <p style="margin-bottom: 0.5em;">${pub.authors}</p>
+                        ${descHtml}
+                    </div>
+                `);
+			});
+		});
+	</script>
+
+</body>
+
+</html>
