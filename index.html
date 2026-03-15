@@ -2,52 +2,97 @@
 <html>
 
 <head>
-	<title>Zixiao Guo - Portfolio</title>
+	<title>Zixiao Guo</title>
+	<link rel="icon" type="image/png" href="images/favicon.png" />
+	<meta name="description"
+		content="Academic portfolio of Zixiao Guo, Master's student at CAS. Research focuses on cryosphere remote sensing, AI, and ice shelf dynamics." />
+	<meta name="keywords"
+		content="Zixiao Guo, Cryosphere Remote Sensing, Ice Shelf Dynamics, SAM, GIS, Chinese Academy of Sciences, CAS, 冰冻圈遥感, 测绘科学与技术, 中科院精密测量院, 长沙理工大学" />
+	<meta name="robots" content="index, follow" />
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 	<link rel="stylesheet" href="assets/css/main.css" />
 
 	<style>
-		#header {
-			background: rgba(245, 245, 245, 0.8) !important;
-			backdrop-filter: blur(10px);
-			border-right: 1px solid rgba(0, 0, 0, 0.05);
-		}
+        /* 1. 正文排版：深色字体，提高阅读舒适度 */
+        body, p, ul li, span {
+            color: #333333 !important; 
+            line-height: 1.8 !important; 
+        }
+        h1, h2, h3, h4, h5, h6, strong {
+            color: #1a1a1a !important; 
+        }
+        /* 2. 重塑侧边栏：保持在右侧、找回斜体、修正颜色 */
+        #header {
+            right: 0 !important;
+            left: auto !important; 
+            background: #fdfdfd !important; 
+            /* box-shadow: -2px 0 15px rgba(0, 0, 0, 0.05);  */
+            border-left: none !important;
+        }
 
-		#header nav ul {
-			border: none !important;
-		}
+        /* 调整头像 */
+        #header .avatar img {
+            width: 140px !important; 
+            height: 140px !important;
+            border-radius: 50% !important; 
+            border: 3px solid #ffffff; 
+            /* box-shadow: 0 4px 10px rgba(0,0,0,0.1); */
+            object-fit: cover !important; 
+        }
 
-		#header nav ul li {
-			border-top: none !important;
-		}
+        /* 修复名字看不见的问题：强制指定 #logo 下链接的颜色 */
+        #header h1#logo a {
+            color: #444444 !important;
+            text-decoration: none !important;
+            border-bottom: none !important;
+        }
 
-		#header h1,
-		#header h1 a,
-		#header p {
-			color: #444 !important;
-		}
+        /* 找回斜体：将 font-style 改回 italic */
+        #header p {
+            font-style: italic !important; /* 重新启用斜体 */
+            font-size: 0.9em !important;
+            color: #555555 !important;
+            margin-bottom: 1.5em !important;
+            line-height: 1.5 !important;
+        }
 
-		#header nav ul li a,
-		#header .icons a {
-			color: #666 !important;
-		}
+        /* 优化导航栏菜单 */
+        #header nav ul { border: none !important; }
+        #header nav ul li { border-top: none !important; }
+        
+        #header nav ul li a {
+            color: #777777 !important;
+            padding: 0.5em 0 !important;
+        }
+        #header nav ul li a:hover {
+            color: #222 !important;
+            background: rgba(0, 0, 0, 0.04) !important;
+            border-radius: 6px;
+        }
+        #header nav ul li a.active {
+            color: #000 !important;
+            font-weight: 700 !important;
+            background: none !important;
+        }
 
-		#header nav ul li a:hover {
-			color: #000 !important;
-			background: rgba(0, 0, 0, 0.03) !important;
-		}
+        /* 底部图标 */
+        #header .icons a { color: #888 !important; }
+        #header .icons a:hover { color: #222 !important; }
 
-		#header nav ul li a.active {
-			color: #000 !important;
-			font-weight: bold;
-			background: none !important;
-		}
-
-		#titleBar .toggle:before {
-			background: #222222;
-		}
-	</style>
+        /* 3. 适配屏幕 */
+        @media screen and (min-width: 1025px) {
+            #header {
+                width: 20em !important; 
+            }
+            #wrapper {
+                padding-right: 20em !important; 
+                padding-left: 0 !important;
+            }
+        }
+        
+        #titleBar .toggle:before { background: #222222; }
+    </style>
 </head>
 
 <body class="is-preload">
@@ -92,13 +137,8 @@
 						<h3>About Me</h3>
 						<p>Exploring the cryosphere through Artificial Intelligence.</p>
 					</header>
-					<p>I am a first-year Master's student majoring in Surveying and Mapping Science and Technology at
-						the Innovation Academy for Precision Measurement Science and Technology, Chinese Academy of
-						Sciences (CAS). My research primarily focuses on cryosphere remote sensing, specifically
-						exploring how advanced AI models can be integrated to solve complex geographical problems.</p>
-					<!-- <p>I am highly motivated and currently preparing to apply for an overseas Ph.D. program (CSC or full
-						scholarship) to further my research in ice dynamics and automated remote sensing interpretation.
-					</p> -->
+
+					<div id="about-text"></div>
 
 					<h4 style="margin-top: 2.5em; margin-bottom: 1em;">Education</h4>
 					<div id="edu-list"></div>
@@ -112,35 +152,18 @@
 				<div class="container">
 					<h3>Technical Skills</h3>
 					<h4 style="margin-top: 1em; margin-bottom: 0.5em;">Deep Learning & Programming</h4>
-					<ul class="feature-icons" style="margin-bottom: 1.5em;">
+					<ul class="feature-icons" style="margin-bottom: 0.5em;">
 						<li class="icon brands fa-python">Python & Deep Learning</li>
 						<li class="icon solid fa-code">MATLAB</li>
-						<p>I am interested in programming. During my undergraduate studies, I actively applied
-							programming to solve practical course problems, including GNSS data processing, point cloud
-							data processing, and image processing. Having worked with languages such as Python, C, C#,
-							and JavaScript, I consider these programming languages to be powerful and essential tools
-							for tackling complex challenges.
-						</p>
-						<p>Currently, my primary programming language is Python, which I extensively use for image
-							processing and deep learning. My focus is particularly on semantic segmentation—utilizing
-							architectures like U-Net and DeepLab—as well as vision foundation models such as the Segment
-							Anything Model (SAM). In fact, my research heavily relies on applying SAM to extract specific features in Amery Ice Shelf and Petermann Glacier. Additionally, I maintain a strong interest in MATLAB, especially
-							regarding its application in the numerical simulation of glaciers.</p>
 					</ul>
+					<div id="skill-prog-text" style="margin-bottom: 1.5em;"></div>
+
 					<h4 style="margin-bottom: 0.5em;">Spatial Data Processing & Analysis</h4>
-					<ul class="feature-icons">
+					<ul class="feature-icons" style="margin-bottom: 0.5em;">
 						<li class="icon solid fa-globe">GIS Software</li>
 						<li class="icon solid fa-chart-area">Spatial Data Analysis</li>
-						<p>I am proficient in various Geographic Information System (GIS) software, such as ArcGIS Pro
-							and QGIS, and possess a solid understanding of the fundamental principles of spatial data
-							processing, particularly in handling multi-source remote sensing data. During my
-							undergraduate studies, I engaged extensively in processing diverse satellite datasets,
-							including the Sentinel and Landsat series, ICESat-2, and various derivative products.
-						</p>
-						<p>Currently, my primary focus is on exploring how to better leverage the Google Earth Engine
-							(GEE) platform to process these massive datasets, with a specific emphasis on its
-							applications in cryosphere remote sensing.</p>
 					</ul>
+					<div id="skill-spatial-text" style="margin-bottom: 1.5em;"></div>
 				</div>
 			</section>
 
@@ -155,17 +178,7 @@
 				<div class="container">
 					<h3>Research Projects</h3>
 					<p>Focusing on ice shelf dynamics and automated feature extraction.</p>
-					<div style="margin-bottom: 2em;">
-						<h4 style="margin-bottom: 0.5em;">Cryosphere Feature Segmentation via SAM</h4>
-						<p>Fine-tuned the Segment Anything Model (SAM) using parameter-efficient methods like LoRA to
-							automatically and precisely segment supraglacial lakes and ice crevasses from remote sensing
-							imagery.</p>
-					</div>
-					<div style="margin-bottom: 2em;">
-						<h4 style="margin-bottom: 0.5em;">Amery Ice Shelf Dynamics Analysis</h4>
-						<p>Processed multi-source remote sensing data to analyze the ice flow velocity and evaluate the
-							rift propagation patterns on the Amery Ice Shelf.</p>
-					</div>
+					<div id="project-list"></div>
 				</div>
 			</section>
 
@@ -175,7 +188,7 @@
 					<p>I am actively seeking Ph.D. opportunities. Please feel free to reach out if you have any
 						questions or would like to discuss potential research collaborations.</p>
 					<ul class="actions">
-						<li><a href="" class="button">Download CV (PDF)</a></li>
+						<li><a href="" class="button">My CV</a></li>
 					</ul>
 				</div>
 			</section>
@@ -194,7 +207,30 @@
 
 	<script>
 		$(document).ready(function () {
-			// 渲染教育经历
+			// 1. 渲染 About Me 段落
+			myData.about.forEach(paragraph => {
+				$('#about-text').append(`<p>${paragraph}</p>`);
+			});
+
+			// 2. 渲染 技能描述段落
+			myData.skillsText.programming.forEach(p => {
+				$('#skill-prog-text').append(`<p>${p}</p>`);
+			});
+			myData.skillsText.spatial.forEach(p => {
+				$('#skill-spatial-text').append(`<p>${p}</p>`);
+			});
+
+			// 3. 渲染 项目经历
+			myData.projects.forEach(proj => {
+				$('#project-list').append(`
+                    <div style="margin-bottom: 2em;">
+                        <h4 style="margin-bottom: 0.5em;">${proj.title}</h4>
+                        <p>${proj.desc}</p>
+                    </div>
+                `);
+			});
+
+			// 4. 渲染教育经历
 			myData.education.forEach(edu => {
 				$('#edu-list').append(`
                     <div style="margin-bottom: 1.5em;">
@@ -207,7 +243,7 @@
                 `);
 			});
 
-			// 渲染奖项
+			// 5. 渲染奖项
 			myData.awards.forEach(award => {
 				$('#award-list').append(`
                     <li style="margin-bottom: 0.8em; display: flex; justify-content: space-between; border-bottom: 1px dashed rgba(0,0,0,0.1); padding-bottom: 0.5em;">
@@ -217,7 +253,7 @@
                 `);
 			});
 
-			// 渲染论文
+			// 6. 渲染论文
 			myData.publications.forEach(pub => {
 				let doiHtml = pub.doi ? `<p style="margin-bottom: 0.5em;"><a href="${pub.doi}" target="_blank">DOI: ${pub.doi.split('doi.org/')[1] || pub.doi}</a></p>` : '';
 				let descHtml = pub.desc ? `<p>${pub.desc}</p>` : '';
