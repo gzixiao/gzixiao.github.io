@@ -37,11 +37,13 @@ const myData = {
     education: [
         {
             degree: "M.E. in Surveying and Mapping Science and Technology",
+            gpa: "",
             time: "Sep. 2025 - Present",
             school: "Innovation Academy for Precision Measurement Science and Technology, Chinese Academy of Sciences (CAS)"
         },
         {
             degree: "B.E. in Surveying and Mapping Engineering",
+            gpa: "3.84 / 4.00",
             time: "Sep. 2021 - Jun. 2025",
             school: "Changsha University of Science and Technology"
         }
