@@ -14,85 +14,112 @@
 	<link rel="stylesheet" href="assets/css/main.css" />
 
 	<style>
-        /* 1. 正文排版：深色字体，提高阅读舒适度 */
-        body, p, ul li, span {
-            color: #333333 !important; 
-            line-height: 1.8 !important; 
-        }
-        h1, h2, h3, h4, h5, h6, strong {
-            color: #1a1a1a !important; 
-        }
-        /* 2. 重塑侧边栏：保持在右侧、找回斜体、修正颜色 */
-        #header {
-            right: 0 !important;
-            left: auto !important; 
-            background: #fdfdfd !important; 
-            /* box-shadow: -2px 0 15px rgba(0, 0, 0, 0.05);  */
-            border-left: none !important;
-        }
+		/* 1. 正文排版：深色字体，提高阅读舒适度 */
+		body,
+		p,
+		ul li,
+		span {
+			color: #333333 !important;
+			line-height: 1.8 !important;
+		}
 
-        /* 调整头像 */
-        #header .avatar img {
-            width: 140px !important; 
-            height: 140px !important;
-            border-radius: 50% !important; 
-            border: 3px solid #ffffff; 
-            /* box-shadow: 0 4px 10px rgba(0,0,0,0.1); */
-            object-fit: cover !important; 
-        }
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6,
+		strong {
+			color: #1a1a1a !important;
+		}
 
-        /* 修复名字看不见的问题：强制指定 #logo 下链接的颜色 */
-        #header h1#logo a {
-            color: #444444 !important;
-            text-decoration: none !important;
-            border-bottom: none !important;
-        }
+		/* 2. 重塑侧边栏：保持在右侧、找回斜体、修正颜色 */
+		#header {
+			right: 0 !important;
+			left: auto !important;
+			background: #fdfdfd !important;
+			/* box-shadow: -2px 0 15px rgba(0, 0, 0, 0.05);  */
+			border-left: none !important;
+		}
 
-        /* 找回斜体：将 font-style 改回 italic */
-        #header p {
-            font-style: italic !important; /* 重新启用斜体 */
-            font-size: 0.9em !important;
-            color: #555555 !important;
-            margin-bottom: 1.5em !important;
-            line-height: 1.5 !important;
-        }
+		/* 调整头像 */
+		#header .avatar img {
+			width: 140px !important;
+			height: 140px !important;
+			border-radius: 50% !important;
+			border: 3px solid #ffffff;
+			/* box-shadow: 0 4px 10px rgba(0,0,0,0.1); */
+			object-fit: cover !important;
+		}
 
-        /* 优化导航栏菜单 */
-        #header nav ul { border: none !important; }
-        #header nav ul li { border-top: none !important; }
-        
-        #header nav ul li a {
-            color: #777777 !important;
-            padding: 0.5em 0 !important;
-        }
-        #header nav ul li a:hover {
-            color: #222 !important;
-            background: rgba(0, 0, 0, 0.04) !important;
-            border-radius: 6px;
-        }
-        #header nav ul li a.active {
-            color: #000 !important;
-            font-weight: 700 !important;
-            background: none !important;
-        }
+		/* 修复名字看不见的问题：强制指定 #logo 下链接的颜色 */
+		#header h1#logo a {
+			color: #444444 !important;
+			text-decoration: none !important;
+			border-bottom: none !important;
+		}
 
-        /* 底部图标 */
-        #header .icons a { color: #888 !important; }
-        #header .icons a:hover { color: #222 !important; }
+		/* 找回斜体：将 font-style 改回 italic */
+		#header p {
+			font-style: italic !important;
+			/* 重新启用斜体 */
+			font-size: 0.9em !important;
+			color: #555555 !important;
+			margin-bottom: 1.5em !important;
+			line-height: 1.5 !important;
+		}
 
-        /* 3. 适配屏幕 */
-        @media screen and (min-width: 1025px) {
-            #header {
-                width: 20em !important; 
-            }
-            #wrapper {
-                padding-right: 20em !important; 
-                padding-left: 0 !important;
-            }
-        }
-        
-        #titleBar .toggle:before { background: #222222; }
-    </style>
+		/* 优化导航栏菜单 */
+		#header nav ul {
+			border: none !important;
+		}
+
+		#header nav ul li {
+			border-top: none !important;
+		}
+
+		#header nav ul li a {
+			color: #777777 !important;
+			padding: 0.5em 0 !important;
+		}
+
+		#header nav ul li a:hover {
+			color: #222 !important;
+			background: rgba(0, 0, 0, 0.04) !important;
+			border-radius: 6px;
+		}
+
+		#header nav ul li a.active {
+			color: #000 !important;
+			font-weight: 700 !important;
+			background: none !important;
+		}
+
+		/* 底部图标 */
+		#header .icons a {
+			color: #888 !important;
+		}
+
+		#header .icons a:hover {
+			color: #222 !important;
+		}
+
+		/* 3. 适配屏幕 */
+		@media screen and (min-width: 1025px) {
+			#header {
+				width: 20em !important;
+			}
+
+			#wrapper {
+				padding-right: 20em !important;
+				padding-left: 0 !important;
+			}
+		}
+
+		#titleBar .toggle:before {
+			background: #222222;
+		}
+	</style>
 </head>
 
 <body class="is-preload">
@@ -112,7 +139,7 @@
 				<li><a href="#skills">Skills</a></li>
 				<li><a href="#publications">Publications</a></li>
 				<li><a href="#projects">Research Projects</a></li>
-				<li><a href="#contact">Others</a></li>
+				<!-- <li><a href="#contact">Others</a></li> -->
 			</ul>
 		</nav>
 		<footer>
@@ -124,30 +151,45 @@
 			</ul>
 		</footer>
 	</section>
-
 	<div id="wrapper">
 		<div id="main">
-
 			<section id="about">
 				<div class="image main" data-position="center">
 					<img src="images/banner_new.jpg" alt="Cryosphere Remote Sensing" />
 				</div>
+
 				<div class="container">
 					<header class="major">
 						<h3>About Me</h3>
-						<p>Exploring the cryosphere through Artificial Intelligence.</p>
+						<h4>Exploring the cryosphere through Artificial Intelligence.</h4>
 					</header>
-
 					<div id="about-text"></div>
-
-					<h4 style="margin-top: 2.5em; margin-bottom: 1em;">Education</h4>
+					<ul class="actions">
+						<li>
+							<a href="assets/docs/CV.pdf" target="_blank" rel="noopener noreferrer" class="button" style="
+           background-color: #496b85;
+           color: #ffffff !important;
+           font-size: 0.85em;
+           padding: 0.55em 1.3em;
+           height: auto;
+           line-height: 1.4;
+           border: none;
+           border-radius: 5px;
+           font-weight: 600;
+           box-shadow: none;
+       ">
+								Download My CV
+							</a>
+						</li>
+					</ul>
+					<h4>Education</h4>
 					<div id="edu-list"></div>
-
-					<h4 style="margin-top: 2.5em; margin-bottom: 1em;">Honors & Awards</h4>
-					<ul id="award-list" style="list-style: none; padding-left: 0; margin-bottom: 2em;"></ul>
+					<h4 style="margin-top: 2em;">Honors & Awards</h4>
+					<ul id="award-list" style="list-style: none; padding-left: 0; margin-bottom: 2em;">
+					</ul>
 				</div>
-			</section>
 
+			</section>
 			<section id="skills">
 				<div class="container">
 					<h3>Technical Skills</h3>
@@ -157,7 +199,6 @@
 						<li class="icon solid fa-code">MATLAB</li>
 					</ul>
 					<div id="skill-prog-text" style="margin-bottom: 1.5em;"></div>
-
 					<h4 style="margin-bottom: 0.5em;">Spatial Data Processing & Analysis</h4>
 					<ul class="feature-icons" style="margin-bottom: 0.5em;">
 						<li class="icon solid fa-globe">GIS Software</li>
@@ -166,23 +207,20 @@
 					<div id="skill-spatial-text" style="margin-bottom: 1.5em;"></div>
 				</div>
 			</section>
-
 			<section id="publications">
 				<div class="container">
 					<h3>Publications</h3>
 					<div id="pub-list"></div>
 				</div>
 			</section>
-
 			<section id="projects">
 				<div class="container">
 					<h3>Research Projects</h3>
-					<p>Focusing on ice shelf dynamics and automated feature extraction.</p>
+					<!-- <p>Focusing on ice shelf dynamics and automated feature extraction.</p> -->
 					<div id="project-list"></div>
 				</div>
 			</section>
-
-			<section id="contact">
+			<!-- <section id="contact">
 				<div class="container">
 					<h3>Others</h3>
 					<p>I am actively seeking Ph.D. opportunities. Please feel free to reach out if you have any
@@ -191,11 +229,10 @@
 						<li><a href="assets/docs/CV.pdf" target="_blank" class="button">Download My CV</a></li>
 					</ul>
 				</div>
-			</section>
+			</section> -->
 
 		</div>
 	</div>
-
 	<script src="assets/js/jquery.min.js"></script>
 	<script src="assets/js/jquery.scrollex.min.js"></script>
 	<script src="assets/js/jquery.scrolly.min.js"></script>
@@ -204,7 +241,6 @@
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
 	<script src="data.js"></script>
-
 	<script>
 		$(document).ready(function () {
 			// 1. 渲染 About Me 段落
@@ -223,18 +259,22 @@
 			// 3. 渲染 项目经历
 			myData.projects.forEach(proj => {
 				$('#project-list').append(`
-                    <div style="margin-bottom: 2em;">
-                        <h4 style="margin-bottom: 0.5em;">${proj.title}</h4>
-                        <p>${proj.desc}</p>
-                    </div>
-                `);
+        		<div style="margin-bottom: 2em;">
+            	<h4 style="margin-bottom: 0.5em;">${proj.title}</h4>
+            	<p style="margin-bottom: 0.5em; color: #666;">
+                	${proj.date} | ${proj.role}
+            	</p>
+            	<p style="margin-top: 0;">
+                	${proj.desc}
+            	</p>
+        		</div>`);
 			});
 
 			// 4. 渲染教育经历
-            myData.education.forEach(edu => {
-                let gpaHtml = edu.gpa ? `<span style="display: inline-block; margin-left: 12px; font-size: 0.85em; color: #444; background: #f4f4f4; padding: 2px 8px; border-radius: 4px; font-weight: 600;">GPA: ${edu.gpa}</span>` : '';
+			myData.education.forEach(edu => {
+				let gpaHtml = edu.gpa ? `<span style="display: inline-block; margin-left: 12px; font-size: 0.85em; color: #444; background: #f4f4f4; padding: 2px 8px; border-radius: 4px; font-weight: 600;">GPA: ${edu.gpa}</span>` : '';
 
-                $('#edu-list').append(`
+				$('#edu-list').append(`
                     <div style="margin-bottom: 1.8em;">
                         <p style="margin-bottom: 0.3em; display: flex; justify-content: space-between; align-items: center;">
                             <strong style="font-size: 1.05em;">${edu.degree} ${gpaHtml}</strong>
@@ -243,7 +283,7 @@
                         <p style="margin-bottom: 0; font-size: 0.95em; color: #555;"><em>${edu.school}</em></p>
                     </div>
                 `);
-            });
+			});
 
 			// 5. 渲染奖项
 			myData.awards.forEach(award => {
@@ -262,7 +302,7 @@
 
 				$('#pub-list').append(`
                     <div style="margin-bottom: 2em;">
-                        <p style="margin-bottom: 0.5em;">[${pub.id}] ${pub.title} ${pub.journal ? pub.journal : ''}</p>
+                        <p style="margin-bottom: 0.5em;"><strong>[${pub.id}] ${pub.title}</strong> ${pub.journal ? pub.journal : ''}</p>
                         ${doiHtml}
                         <p style="margin-bottom: 0.5em;">${pub.authors}</p>
                         ${descHtml}
